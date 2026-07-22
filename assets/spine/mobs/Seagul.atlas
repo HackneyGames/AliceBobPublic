@@ -1,0 +1,65 @@
+Seagul.png
+size:520,520
+filter:Linear,Linear
+pma:true
+scale:0.5
+Layer
+bounds:423,117,7,7
+Layer_1
+bounds:423,117,7,7
+Layer (3)
+bounds:291,186,31,15
+Layer 10
+bounds:437,60,64,57
+rotate:90
+Layer 11
+bounds:328,104,93,97
+Layer 12
+bounds:168,53,93,130
+Layer 13
+bounds:291,360,149,158
+Layer 14
+bounds:2,10,164,173
+Layer 15
+bounds:424,228,94,130
+Layer 16
+bounds:328,19,83,107
+rotate:90
+Layer 17
+bounds:424,154,72,75
+rotate:90
+Layer 2
+bounds:263,29,41,34
+Layer 20
+bounds:437,7,30,24
+Layer 3
+bounds:2,2,6,6
+offsets:0,0,6,7
+Layer 4
+bounds:498,474,44,18
+rotate:90
+Layer 5
+bounds:442,367,46,21
+Layer 6
+bounds:168,20,87,31
+offsets:0,0,87,32
+Layer 7
+bounds:423,126,71,26
+Layer 8
+bounds:437,33,71,25
+offsets:1,0,72,25
+Layer_2
+bounds:168,2,16,13
+offsets:0,0,17,13
+rotate:90
+body
+bounds:2,185,287,333
+lip
+bounds:442,390,128,54
+rotate:90
+teeth
+bounds:263,65,118,63
+offsets:1,1,119,64
+rotate:90
+wing2
+bounds:291,203,131,155

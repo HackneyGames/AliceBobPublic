@@ -1,0 +1,29 @@
+Deer.png
+size:676,676
+filter:Linear,Linear
+pma:true
+scale:0.7
+Layer 2
+bounds:575,367,88,81
+offsets:8,8,104,97
+Layer11
+bounds:2,299,407,375
+offsets:7,8,414,392
+Layer12
+bounds:411,350,85,324
+Layer13
+bounds:498,396,75,278
+offsets:1,0,76,278
+Layer14
+bounds:575,450,88,224
+Layer14 copy 3
+bounds:2,2,295,404
+offsets:0,128,299,532
+rotate:90
+Layer15
+bounds:498,352,74,42
+Layer16
+bounds:411,305,81,43
+Layer17
+bounds:574,349,64,16
+offsets:0,1,64,17

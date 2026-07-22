@@ -1,0 +1,36 @@
+Fish.png
+size:552,552
+filter:Linear,Linear
+pma:true
+scale:0.5
+Head
+bounds:2,175,314,375
+Layer
+bounds:2,7,21,33
+Layer 3
+bounds:475,195,55,74
+rotate:90
+Layer 4
+bounds:263,117,42,56
+Layer 5
+bounds:263,99,17,16
+offsets:2,2,21,20
+Layer 6
+bounds:140,2,68,133
+rotate:90
+Layer 8
+bounds:458,60,45,124
+Layer 9
+bounds:505,73,45,120
+Layer14
+bounds:2,42,136,131
+Layer16
+bounds:318,108,76,138
+rotate:90
+Layer18
+bounds:140,72,121,101
+lowerback
+bounds:318,252,298,231
+rotate:90
+mouth
+bounds:318,186,155,64

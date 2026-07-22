@@ -1,0 +1,54 @@
+Bob.png
+size:740,740
+filter:Linear,Linear
+pma:true
+scale:0.43
+Layer 2
+bounds:275,162,242,131
+Layer 3
+bounds:677,667,59,71
+Layer15
+bounds:425,12,96,148
+Layer19
+bounds:275,2,148,158
+Layer2
+bounds:619,504,111,95
+rotate:90
+Layer3
+bounds:261,617,121,414
+rotate:90
+Layer5
+bounds:2,415,257,323
+Layer8
+bounds:2,57,135,356
+Layer9
+bounds:261,481,134,356
+rotate:90
+_new1Layer
+bounds:677,619,46,46
+_new1Layer 8
+bounds:79,22,24,33
+_new1Layer 9
+bounds:523,19,28,50
+rotate:90
+_new1Layer13
+bounds:523,49,109,138
+_new1Layer_1
+bounds:2,8,47,75
+rotate:90
+_new1Layer_2
+bounds:628,262,20,29
+_new1Layer_3
+bounds:139,14,127,140
+_new1Layer_4
+bounds:504,335,144,121
+rotate:90
+_new1Layer_5
+bounds:519,189,107,144
+_new1Layer_6
+bounds:628,293,81,209
+_new1Shape 2
+bounds:275,295,227,184
+offsets:0,2,227,186
+_new1Shape 2_1
+bounds:139,156,134,257

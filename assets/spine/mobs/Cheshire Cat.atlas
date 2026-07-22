@@ -1,0 +1,61 @@
+Cheshire Cat.png
+size:956,316
+filter:Linear,Linear
+pma:true
+scale:0.52
+Layer 1
+bounds:763,38,33,34
+Layer 2
+bounds:198,26,44,43
+offsets:2,2,48,47
+Layer 3
+bounds:690,74,112,111
+offsets:8,8,127,126
+rotate:90
+Layer 6
+bounds:567,66,121,120
+offsets:7,7,139,139
+Layer3
+bounds:690,2,71,70
+Layer3 copy
+bounds:525,4,67,60
+Layer4
+bounds:594,4,60,62
+rotate:90
+Layer4 copy
+bounds:138,14,55,58
+rotate:90
+Layer5
+bounds:70,11,66,58
+Layer5 copy
+bounds:2,10,66,59
+R  F
+bounds:902,7,34,34
+body
+bounds:2,71,219,318
+rotate:90
+ear1
+bounds:812,166,124,123
+rotate:90
+ear2
+bounds:322,38,82,143
+rotate:90
+eyes
+bounds:902,43,121,52
+rotate:90
+eyes(2)
+bounds:244,11,77,25
+offsets:1,15,92,50
+fur
+bounds:803,11,153,97
+rotate:90
+head
+bounds:322,122,243,168
+jaw
+bounds:567,188,243,102
+tail35
+bounds:2,292,19,943
+rotate:90
+teeth
+bounds:467,3,117,56
+rotate:90

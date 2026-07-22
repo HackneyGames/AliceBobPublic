@@ -1,0 +1,36 @@
+Alice.png
+size:584,584
+filter:Linear,Linear
+pma:true
+scale:0.56
+1Layer 3
+bounds:2,105,92,477
+1Layer 4
+bounds:190,111,218,202
+1Layer 8
+bounds:96,105,92,477
+Layer10
+bounds:190,389,68,193
+Layer12
+bounds:114,7,96,154
+offsets:1,1,98,156
+rotate:90
+Layer15
+bounds:410,176,137,172
+rotate:90
+Layer16
+bounds:448,30,127,55
+Layer19
+bounds:2,5,98,110
+rotate:90
+Layer21
+bounds:270,315,311,267
+Layer23
+bounds:270,14,95,114
+offsets:0,0,96,114
+rotate:90
+Layer25
+bounds:448,87,87,128
+rotate:90
+Layer42
+bounds:386,19,60,90

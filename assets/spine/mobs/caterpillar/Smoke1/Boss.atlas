@@ -1,0 +1,13 @@
+Boss.png
+size:464,192
+filter:Linear,Linear
+pma:true
+scale:0.52
+smoke_1_1
+bounds:209,71,57,22
+smoke_6
+bounds:2,153,457,36
+smoke_6_1
+bounds:209,95,116,56
+smoke_7_1
+bounds:2,2,205,149

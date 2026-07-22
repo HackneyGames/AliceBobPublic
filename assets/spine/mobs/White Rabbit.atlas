@@ -1,0 +1,57 @@
+White Rabbit.png
+size:448,448
+filter:Linear,Linear
+pma:true
+Layer 11
+bounds:423,269,18,21
+offsets:1,1,20,23
+Layer 12
+bounds:335,23,18,21
+offsets:1,1,20,23
+Layer 13
+bounds:309,293,31,25
+Layer 14
+bounds:167,78,35,20
+Layer 15
+bounds:352,135,27,14
+Layer 16
+bounds:300,77,61,48
+offsets:0,0,64,48
+Layer 9(2)
+bounds:2,70,193,163
+offsets:2,2,197,166
+rotate:90
+Layer10
+bounds:2,6,171,62
+Layer11
+bounds:423,292,26,23
+offsets:1,1,28,25
+rotate:90
+Layer12
+bounds:208,127,146,142
+rotate:90
+Layer13
+bounds:335,46,29,24
+offsets:1,1,31,26
+rotate:90
+Layer14
+bounds:2,265,182,181
+Layer15
+bounds:167,100,39,163
+Layer16
+bounds:186,275,121,171
+Layer17
+bounds:352,233,69,85
+Layer18
+bounds:257,4,76,70
+offsets:1,1,78,72
+Layer19
+bounds:352,151,80,65
+rotate:90
+Layer2
+bounds:208,76,90,49
+Layer20
+bounds:175,2,72,80
+rotate:90
+Layer8
+bounds:309,320,134,126

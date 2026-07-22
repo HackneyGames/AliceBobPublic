@@ -1,0 +1,114 @@
+Sonya.png
+size:752,752
+filter:Linear,Linear
+pma:true
+scale:0.6
+1
+bounds:2,153,171,388
+10
+bounds:680,318,23,265
+2
+bounds:175,163,173,378
+3-1
+bounds:179,2,152,77
+3-2
+bounds:387,654,96,343
+offsets:0,1,96,344
+rotate:90
+4-1
+bounds:411,153,129,115
+4-2
+bounds:350,170,59,371
+5-1
+bounds:480,275,162,48
+offsets:0,1,162,50
+5-2
+bounds:179,81,80,211
+rotate:90
+6-1
+bounds:614,110,163,43
+rotate:90
+6-2
+bounds:480,325,110,198
+rotate:90
+7
+bounds:387,585,67,313
+rotate:90
+8
+bounds:411,270,67,313
+9
+bounds:659,52,49,264
+Layer 1
+bounds:732,712,18,18
+offsets:2,2,23,22
+Layer 1 copy
+bounds:732,732,18,18
+offsets:2,3,23,22
+Layer 2
+bounds:644,308,15,13
+offsets:2,3,19,19
+rotate:90
+Layer 2 copy
+bounds:387,543,15,14
+offsets:2,3,19,19
+rotate:90
+Layer 3
+bounds:350,164,4,4
+Layer 7
+bounds:350,164,4,4
+Layer 4
+bounds:646,98,10,10
+offsets:0,0,11,11
+Layer 5
+bounds:387,560,23,22
+offsets:1,1,25,24
+rotate:90
+Layer 6
+bounds:723,596,23,22
+offsets:1,1,25,24
+Layer 8
+bounds:31,9,10,10
+offsets:0,0,11,11
+Layer 9
+bounds:333,9,64,70
+Layer11
+bounds:542,148,70,125
+offsets:0,0,70,211
+Layer11 copy
+bounds:392,82,69,123
+rotate:90
+Layer11_1
+bounds:399,25,55,116
+rotate:90
+Layer12
+bounds:2,21,175,130
+offsets:0,5,179,142
+Layer13
+bounds:517,22,56,59
+rotate:90
+Layer14
+bounds:517,80,62,66
+Layer15
+bounds:399,3,29,20
+Layer16
+bounds:2,3,27,16
+offsets:0,1,27,17
+Layer17
+bounds:723,620,25,32
+offsets:0,1,26,34
+Layer17 copy
+bounds:612,83,25,32
+offsets:0,2,26,34
+rotate:90
+Layer19
+bounds:430,7,19,16
+Layer20
+bounds:702,599,53,19
+rotate:90
+Layer9 copy
+bounds:581,87,29,59
+fake body
+bounds:2,543,383,207
+offsets:0,0,383,211
+main body
+bounds:480,437,198,146
